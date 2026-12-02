@@ -1,55 +1,19 @@
 [
   {
     "change_language": [
-      "implement",
       "architect",
-      "integration",
-      "build"
+      "integrate"
     ],
-    "company": "outsight",
+    "company": "pointclickcare",
     "event": "NEW JOB",
-    "location": "Paris",
+    "location": "Remote or Mississauga",
     "new_technologies": [
-      "aws"
-    ],
-    "score": 48,
-    "source": "lever",
-    "source_site": "outsight",
-    "title": "Back-end and Integration Engineer",
-    "url": "https://jobs.lever.co/outsight/d7ceaeb0-fb07-4870-a1c4-0392083f0334"
-  },
-  {
-    "change_language": [
-      "integration",
-      "build"
-    ],
-    "company": "outsight",
-    "event": "NEW JOB",
-    "location": "Paris",
-    "new_technologies": [
-      "hubspot"
+      "marketo"
     ],
     "score": 40,
     "source": "lever",
-    "source_site": "outsight",
-    "title": "Customer Success Manager",
-    "url": "https://jobs.lever.co/outsight/260f242b-4305-471c-8565-58be7f15766e"
-  },
-  {
-    "change_language": [
-      "integrate",
-      "build"
-    ],
-    "company": "outsight",
-    "event": "NEW JOB",
-    "location": "Paris",
-    "new_technologies": [
-      "hubspot"
-    ],
-    "score": 40,
-    "source": "lever",
-    "source_site": "outsight",
-    "title": "Senior Customer Success Manager",
-    "url": "https://jobs.lever.co/outsight/9d11de4c-e350-4f15-b97d-7d0b3d7f5d84"
+    "source_site": "pointclickcare",
+    "title": "Marketing Automation Architect",
+    "url": "https://jobs.lever.co/pointclickcare/06994a56-6fbe-4003-b47e-2669a8c57b2e"
   }
 ]
