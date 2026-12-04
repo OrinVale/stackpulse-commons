@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "change_language": [
+      "architect",
+      "integrate",
+      "build"
+    ],
+    "company": "pointclickcare",
+    "event": "NEW JOB",
+    "location": "Remote or Mississauga",
+    "new_technologies": [
+      "salesforce"
+    ],
+    "score": 44,
+    "source": "lever",
+    "source_site": "pointclickcare",
+    "title": "(CAD) Customer Success Manager - 8 Month Contract - West",
+    "url": "https://jobs.lever.co/pointclickcare/4b421804-280c-4913-9a0b-1be28ee3ff57"
+  },
+  {
+    "change_language": [
+      "architect",
+      "integrate",
+      "build"
+    ],
+    "company": "pointclickcare",
+    "event": "NEW JOB",
+    "location": "Remote, USA",
+    "new_technologies": [
+      "salesforce"
+    ],
+    "score": 44,
+    "source": "lever",
+    "source_site": "pointclickcare",
+    "title": "(US) Customer Success Manager - 8 Month Contract - West",
+    "url": "https://jobs.lever.co/pointclickcare/1f323fec-afe0-434f-a479-440a5b96acb6"
+  }
+]
