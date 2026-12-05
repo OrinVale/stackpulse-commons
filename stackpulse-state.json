@@ -21,6 +21,9 @@
         "1339dbe1-2123-4425-83fa-bf1b44bdc93c": {
           "technologies": []
         },
+        "167a10ac-fa11-4ab2-8ae8-1d96f31adc88": {
+          "technologies": []
+        },
         "1bc6a2b3-ff85-498f-a0c1-b8a463fc992e": {
           "technologies": [
             "azure"
@@ -885,9 +888,6 @@
         "38a77557-a209-49b0-9335-6a1b643d63fc": {
           "technologies": []
         },
-        "47822d8f-21fb-4ae3-8dc2-40e4b5e24bab": {
-          "technologies": []
-        },
         "566b9b49-b9fd-49f1-af5f-2eb39c6b9dd2": {
           "technologies": []
         },
@@ -921,6 +921,9 @@
         "954c178b-c652-412d-a7bf-32e894a82bd0": {
           "technologies": []
         },
+        "95d09ce3-66c4-4d09-8175-35ab1ecf1fe8": {
+          "technologies": []
+        },
         "9f80401e-4bb1-4565-b8c9-4c0561063db5": {
           "technologies": []
         },
@@ -931,9 +934,6 @@
           "technologies": []
         },
         "b10ea3a4-d74a-4005-8266-6f75db2b135a": {
-          "technologies": []
-        },
-        "b3e12d12-697d-436d-a742-0d83cb7c2fdc": {
           "technologies": []
         },
         "b5408a76-2f1c-4be8-8f6e-f8f264cc364b": {
@@ -1352,6 +1352,9 @@
         "9308ace2-637b-4f77-beb2-a71432f958c5": {
           "technologies": []
         },
+        "9548d048-4930-41e4-ba1a-f2ad214fa5d6": {
+          "technologies": []
+        },
         "9fdece86-1968-4a4d-b622-ab53597514ae": {
           "technologies": []
         },
@@ -1406,112 +1409,6 @@
         }
       },
       "site": "investorflow",
-      "source": "lever"
-    },
-    "lever:jumpcloud": {
-      "company": "jumpcloud",
-      "jobs": {
-        "097d7a4b-c79f-41fe-8173-3271e5558381": {
-          "technologies": []
-        },
-        "0dce2d6a-7e11-40a3-bd2c-a96055f4ee12": {
-          "technologies": []
-        },
-        "135899b9-8cd1-4803-b3d8-919673540640": {
-          "technologies": []
-        },
-        "24beb193-4036-45ef-a3e9-7242ad228a9e": {
-          "technologies": []
-        },
-        "2eeaedae-6d0b-49d1-874d-1651e735e6e7": {
-          "technologies": []
-        },
-        "3b92f862-f00c-41cd-8c1e-fae73997fbde": {
-          "technologies": []
-        },
-        "431dc3ee-ab06-4c27-b0e9-776489e9264d": {
-          "technologies": []
-        },
-        "4c522ac8-51e2-4fa0-82ba-6d2836a712dd": {
-          "technologies": []
-        },
-        "5021c758-9273-43f3-ac21-8d1b4fdb57fa": {
-          "technologies": []
-        },
-        "55f817ff-84bc-4662-8d2f-ad895c0e8135": {
-          "technologies": []
-        },
-        "60f8dc5d-9827-4b44-b656-18c578887c40": {
-          "technologies": []
-        },
-        "60f9796e-9f63-416e-8c7b-8e16cd2ee3dc": {
-          "technologies": []
-        },
-        "61788a74-57b5-4821-bbb0-8e1605fbed5c": {
-          "technologies": []
-        },
-        "70b35b11-8ce1-4eea-a9fd-44f30fe617f5": {
-          "technologies": []
-        },
-        "72907d16-2d4b-4daa-a8db-77439ec7fb92": {
-          "technologies": []
-        },
-        "794d57b9-9269-4835-80b6-2be9c2d87921": {
-          "technologies": []
-        },
-        "7bc2d24c-a892-4032-9b86-ac01bf8c085f": {
-          "technologies": []
-        },
-        "7e142e32-874c-4dbe-a8fc-96284503c553": {
-          "technologies": []
-        },
-        "93ea3ee6-3ca8-454f-9e1a-cafb7a8adec0": {
-          "technologies": []
-        },
-        "9553ee1c-9ee7-4708-b573-0549d43e8fce": {
-          "technologies": []
-        },
-        "9c0c9a19-3f1f-4e83-abc1-2121f09c05dd": {
-          "technologies": []
-        },
-        "af1484dc-9751-4da2-9536-38e34bf6e588": {
-          "technologies": []
-        },
-        "bc24de3b-d0f9-4729-81d6-75b700bbae27": {
-          "technologies": []
-        },
-        "c081ff01-afbc-41a0-a64c-22a42054d474": {
-          "technologies": []
-        },
-        "c401c627-8627-40ba-ac58-606b3940ad08": {
-          "technologies": []
-        },
-        "cc1cd8b4-5ff0-4f8e-89d9-be512785d74e": {
-          "technologies": []
-        },
-        "d045efcf-da77-4ec8-976b-42de957c8f3d": {
-          "technologies": []
-        },
-        "d1f5f329-b3de-441e-a008-8f5613206210": {
-          "technologies": []
-        },
-        "e4495403-691b-40ad-bd71-040a36b0ac36": {
-          "technologies": []
-        },
-        "ebf3b99a-a193-4ac8-83c3-d901af4a3de2": {
-          "technologies": []
-        },
-        "ef852f8d-da6b-460e-ac2f-1407d9c85cf4": {
-          "technologies": []
-        },
-        "f8c7ad2e-38fb-4873-a9c9-28976fb834e3": {
-          "technologies": []
-        },
-        "fe814ed3-7c8e-49a1-9fb2-166bbcacc85e": {
-          "technologies": []
-        }
-      },
-      "site": "jumpcloud",
       "source": "lever"
     },
     "lever:levelai": {
@@ -1744,11 +1641,6 @@
         "cd55ab39-b30a-4b90-8881-52b8811c9dcf": {
           "technologies": []
         },
-        "d31a5adf-791d-4c88-a8e7-4ba4e8c361f7": {
-          "technologies": [
-            "sap"
-          ]
-        },
         "f3e656f5-cb47-4c35-9e7a-00bce29c6a2d": {
           "technologies": []
         }
@@ -1854,6 +1746,9 @@
         "66a5213c-8ca1-433c-b1a2-f797f90747fc": {
           "technologies": []
         },
+        "66f4a867-e5e1-43cd-a555-f47edd491042": {
+          "technologies": []
+        },
         "6ad61820-dff2-43d3-89af-d9001a730b8e": {
           "technologies": []
         },
@@ -1912,6 +1807,9 @@
           "technologies": []
         },
         "8aeeb2cc-b98e-4fdc-b5bd-b62f4f516a33": {
+          "technologies": []
+        },
+        "91f578b7-1fc7-4c90-a0d6-0fa0b95595e2": {
           "technologies": []
         },
         "956fc0f6-707e-48a4-bc2a-c44251de8d0f": {
@@ -2130,9 +2028,6 @@
         "2f074e3f-34dc-4a72-81f2-60305520a3bb": {
           "technologies": []
         },
-        "36121d51-8a8e-4b05-afdb-3ca37b312baf": {
-          "technologies": []
-        },
         "3854caa1-2817-4a69-82ab-570632279879": {
           "technologies": []
         },
@@ -2192,9 +2087,6 @@
             "claude",
             "salesforce"
           ]
-        },
-        "648fcd6f-b34d-4b61-8286-f3131dd6647c": {
-          "technologies": []
         },
         "6526fc85-7320-4d6d-adce-5be5e1c1e198": {
           "technologies": [
@@ -2342,11 +2234,6 @@
         "e10e4d88-3bd6-4200-8052-bb330da3e466": {
           "technologies": []
         },
-        "e4ed7770-9c1b-4a24-bc1c-63a134b25605": {
-          "technologies": [
-            "chatgpt"
-          ]
-        },
         "e56d6df3-16fb-4652-9d97-c6140700d2e0": {
           "technologies": [
             "azure"
@@ -2411,6 +2298,9 @@
       "company": "redoxengine",
       "jobs": {
         "3bc12e88-5f4f-478a-b309-8734ca791344": {
+          "technologies": []
+        },
+        "92e2cccc-f06f-4b47-80ed-02baea7bab7d": {
           "technologies": []
         },
         "b5bd1b9e-e649-4004-9aa2-6180d59cadbc": {
@@ -2654,6 +2544,6 @@
       "source": "lever"
     }
   },
-  "updated_at": "2026-12-04T14:51:01.961610+00:00",
+  "updated_at": "2026-12-05T15:38:29.924378+00:00",
   "version": 1
 }
