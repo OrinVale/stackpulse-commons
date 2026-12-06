@@ -1411,6 +1411,124 @@
       "site": "investorflow",
       "source": "lever"
     },
+    "lever:jumpcloud": {
+      "company": "jumpcloud",
+      "jobs": {
+        "097d7a4b-c79f-41fe-8173-3271e5558381": {
+          "technologies": []
+        },
+        "0dce2d6a-7e11-40a3-bd2c-a96055f4ee12": {
+          "technologies": []
+        },
+        "135899b9-8cd1-4803-b3d8-919673540640": {
+          "technologies": []
+        },
+        "24beb193-4036-45ef-a3e9-7242ad228a9e": {
+          "technologies": []
+        },
+        "2eeaedae-6d0b-49d1-874d-1651e735e6e7": {
+          "technologies": []
+        },
+        "3b92f862-f00c-41cd-8c1e-fae73997fbde": {
+          "technologies": []
+        },
+        "431dc3ee-ab06-4c27-b0e9-776489e9264d": {
+          "technologies": []
+        },
+        "4c522ac8-51e2-4fa0-82ba-6d2836a712dd": {
+          "technologies": []
+        },
+        "5021c758-9273-43f3-ac21-8d1b4fdb57fa": {
+          "technologies": []
+        },
+        "55f817ff-84bc-4662-8d2f-ad895c0e8135": {
+          "technologies": []
+        },
+        "57d05798-578c-4989-b8e0-707e8b4899dd": {
+          "technologies": []
+        },
+        "60f8dc5d-9827-4b44-b656-18c578887c40": {
+          "technologies": []
+        },
+        "60f9796e-9f63-416e-8c7b-8e16cd2ee3dc": {
+          "technologies": []
+        },
+        "61788a74-57b5-4821-bbb0-8e1605fbed5c": {
+          "technologies": []
+        },
+        "70b35b11-8ce1-4eea-a9fd-44f30fe617f5": {
+          "technologies": []
+        },
+        "72907d16-2d4b-4daa-a8db-77439ec7fb92": {
+          "technologies": []
+        },
+        "794d57b9-9269-4835-80b6-2be9c2d87921": {
+          "technologies": []
+        },
+        "7bc2d24c-a892-4032-9b86-ac01bf8c085f": {
+          "technologies": []
+        },
+        "7e142e32-874c-4dbe-a8fc-96284503c553": {
+          "technologies": []
+        },
+        "828ca670-fdab-4b79-91ef-8995db298a19": {
+          "technologies": []
+        },
+        "93ea3ee6-3ca8-454f-9e1a-cafb7a8adec0": {
+          "technologies": []
+        },
+        "9553ee1c-9ee7-4708-b573-0549d43e8fce": {
+          "technologies": []
+        },
+        "9c0c9a19-3f1f-4e83-abc1-2121f09c05dd": {
+          "technologies": []
+        },
+        "af1484dc-9751-4da2-9536-38e34bf6e588": {
+          "technologies": []
+        },
+        "b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2": {
+          "technologies": []
+        },
+        "bc24de3b-d0f9-4729-81d6-75b700bbae27": {
+          "technologies": []
+        },
+        "c081ff01-afbc-41a0-a64c-22a42054d474": {
+          "technologies": []
+        },
+        "c401c627-8627-40ba-ac58-606b3940ad08": {
+          "technologies": []
+        },
+        "cc1cd8b4-5ff0-4f8e-89d9-be512785d74e": {
+          "technologies": []
+        },
+        "d045efcf-da77-4ec8-976b-42de957c8f3d": {
+          "technologies": []
+        },
+        "d1f5f329-b3de-441e-a008-8f5613206210": {
+          "technologies": []
+        },
+        "e4495403-691b-40ad-bd71-040a36b0ac36": {
+          "technologies": []
+        },
+        "ebf3b99a-a193-4ac8-83c3-d901af4a3de2": {
+          "technologies": []
+        },
+        "ef852f8d-da6b-460e-ac2f-1407d9c85cf4": {
+          "technologies": []
+        },
+        "f6cf0d3c-f5f0-4140-9b47-36849bba00eb": {
+          "technologies": []
+        },
+        "f8c7ad2e-38fb-4873-a9c9-28976fb834e3": {
+          "technologies": []
+        },
+        "fe814ed3-7c8e-49a1-9fb2-166bbcacc85e": {
+          "technologies": []
+        }
+      },
+      "site": "jumpcloud",
+      "source": "lever"
+    },
     "lever:levelai": {
       "company": "levelai",
       "jobs": {
@@ -1762,9 +1880,6 @@
           "technologies": []
         },
         "73bb06ab-5283-4a6c-9f43-dc2a6467f2b4": {
-          "technologies": []
-        },
-        "73d76886-c453-4654-a374-3567f610a2c6": {
           "technologies": []
         },
         "788d2cc5-61a2-4c99-9ef6-d881b40077ac": {
@@ -2544,6 +2659,6 @@
       "source": "lever"
     }
   },
-  "updated_at": "2026-12-05T15:38:29.924378+00:00",
+  "updated_at": "2026-12-06T15:39:48.834399+00:00",
   "version": 1
 }
