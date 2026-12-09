@@ -3,32 +3,17 @@
     "change_language": [
       "build"
     ],
-    "company": "wgsn",
+    "company": "pattern",
     "event": "NEW JOB",
-    "location": "London, UK",
+    "location": "Sao Paulo, Brazil",
     "new_technologies": [
-      "salesforce"
+      "chatgpt",
+      "openai"
     ],
-    "score": 30,
+    "score": 38,
     "source": "lever",
-    "source_site": "wgsn",
-    "title": "Business Development Associate - German speaking",
-    "url": "https://jobs.lever.co/wgsn/fc90fac1-3d3b-4c7a-826d-4c61e699fefd"
-  },
-  {
-    "change_language": [
-      "build"
-    ],
-    "company": "wgsn",
-    "event": "NEW JOB",
-    "location": "London, UK",
-    "new_technologies": [
-      "salesforce"
-    ],
-    "score": 30,
-    "source": "lever",
-    "source_site": "wgsn",
-    "title": "Business Development Associate - Italian speaking",
-    "url": "https://jobs.lever.co/wgsn/c4507b9b-b6e3-4cbc-a8c1-f1c46cc0658e"
+    "source_site": "pattern",
+    "title": "Customer Success \u2013 Ecommerce Performance Marketing",
+    "url": "https://jobs.lever.co/pattern/f1fd4fce-6cc4-4db4-8e74-3de989d85dc0"
   }
 ]
