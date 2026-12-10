@@ -1,19 +1,38 @@
 [
   {
     "change_language": [
+      "transformation",
+      "architect",
+      "integration",
       "build"
     ],
-    "company": "pattern",
+    "company": "mendix",
     "event": "NEW JOB",
-    "location": "Sao Paulo, Brazil",
+    "location": "United States",
     "new_technologies": [
-      "chatgpt",
-      "openai"
+      "databricks",
+      "snowflake"
     ],
-    "score": 38,
+    "score": 50,
     "source": "lever",
-    "source_site": "pattern",
-    "title": "Customer Success \u2013 Ecommerce Performance Marketing",
-    "url": "https://jobs.lever.co/pattern/f1fd4fce-6cc4-4db4-8e74-3de989d85dc0"
+    "source_site": "mendix",
+    "title": "Senior Solutions Consultant, BFSI",
+    "url": "https://jobs.lever.co/mendix/5fc6ac08-c1f2-4a8a-94d2-7e6993d47b51"
+  },
+  {
+    "change_language": [
+      "build"
+    ],
+    "company": "emburse",
+    "event": "NEW JOB",
+    "location": "Toronto, ON",
+    "new_technologies": [
+      "salesforce"
+    ],
+    "score": 30,
+    "source": "lever",
+    "source_site": "emburse",
+    "title": "Senior Deal Desk Analyst, SMB",
+    "url": "https://jobs.lever.co/emburse/50625dd0-7372-4f7c-acc6-57bba5216bb8"
   }
 ]
