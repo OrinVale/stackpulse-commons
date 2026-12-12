@@ -9,6 +9,7 @@ investorflow
 jumpcloud
 levelai
 loopreturns
+mendix
 pattern
 pointclickcare
 redoxengine
