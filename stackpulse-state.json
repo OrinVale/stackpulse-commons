@@ -525,9 +525,6 @@
         "922bd5bd-ad35-45ec-ae9e-78820d91b389": {
           "technologies": []
         },
-        "936da1b7-48ab-4e20-9ad2-a22bbd73b51b": {
-          "technologies": []
-        },
         "96c942d2-99ed-4e5c-8087-e620170afd5e": {
           "technologies": []
         },
@@ -563,9 +560,6 @@
           "technologies": []
         },
         "aa294b22-8aa6-4cb4-b547-0878501a6558": {
-          "technologies": []
-        },
-        "af10eb90-4eac-4191-aef1-bbf8db5d2202": {
           "technologies": []
         },
         "b0536280-cc7f-47db-9105-7790a08d738b": {
@@ -754,9 +748,6 @@
         "ee996b9a-53d7-4551-9bae-d9301b6ac3dc": {
           "technologies": []
         },
-        "f0e6d0a8-fb05-444d-8038-3e25b340852f": {
-          "technologies": []
-        },
         "f18f78a5-9eab-4c09-b98b-f27a097af08a": {
           "technologies": []
         },
@@ -773,6 +764,9 @@
           "technologies": []
         },
         "f9a0b1f5-fd20-4a0a-b2e5-9fec401d8573": {
+          "technologies": []
+        },
+        "f9e1d82c-2fef-4a37-a8c1-a093d2160db7": {
           "technologies": []
         },
         "fa3d653d-d4f1-41c0-894d-481682a13c37": {
@@ -874,13 +868,13 @@
         "5b3c7a7f-7b7b-4de3-a349-707ddab2dd02": {
           "technologies": []
         },
+        "5b95f8a1-2409-4590-a703-7b6160c899ee": {
+          "technologies": []
+        },
         "5f1e6ea6-3116-4d01-bae8-d02edeab85f6": {
           "technologies": []
         },
         "639872f0-2820-4bfd-a513-80892da01886": {
-          "technologies": []
-        },
-        "657b61b9-2973-46a2-b72c-1678c5aa900f": {
           "technologies": []
         },
         "79b7f29a-29e9-4ddb-939c-87ec76e00e08": {
@@ -963,9 +957,6 @@
         },
         "ef8f95ae-d495-4c12-9f2f-7f7e8ef43b70": {
           "technologies": []
-        },
-        "f41b239c-f7d0-4192-b995-551954df1ce9": {
-          "technologies": []
         }
       },
       "site": "emburse",
@@ -988,12 +979,6 @@
         },
         "63ed4dbe-ea94-4848-98f9-c238ef426922": {
           "technologies": []
-        },
-        "8781a66f-41ed-4054-b014-9767414ad060": {
-          "technologies": [
-            "hubspot",
-            "salesforce"
-          ]
         },
         "8f2e4c1e-154c-474b-b0e7-1fc6d86849b3": {
           "technologies": []
@@ -1414,6 +1399,12 @@
         "2eeaedae-6d0b-49d1-874d-1651e735e6e7": {
           "technologies": []
         },
+        "37d0a298-3983-4afa-9091-8de433022349": {
+          "technologies": [
+            "mulesoft",
+            "salesforce"
+          ]
+        },
         "3b92f862-f00c-41cd-8c1e-fae73997fbde": {
           "technologies": []
         },
@@ -1425,6 +1416,12 @@
         },
         "5021c758-9273-43f3-ac21-8d1b4fdb57fa": {
           "technologies": []
+        },
+        "549138e6-6a6d-49f2-960c-2de7a9e0f4f6": {
+          "technologies": [
+            "mulesoft",
+            "salesforce"
+          ]
         },
         "57d05798-578c-4989-b8e0-707e8b4899dd": {
           "technologies": []
@@ -1445,9 +1442,6 @@
           "technologies": []
         },
         "794d57b9-9269-4835-80b6-2be9c2d87921": {
-          "technologies": []
-        },
-        "7bc2d24c-a892-4032-9b86-ac01bf8c085f": {
           "technologies": []
         },
         "7e142e32-874c-4dbe-a8fc-96284503c553": {
@@ -1652,9 +1646,6 @@
             "snowflake"
           ]
         },
-        "501e1e65-9cf5-473a-b7ec-5bcd756a935e": {
-          "technologies": []
-        },
         "512acaed-d1a3-4ccd-ad0d-919f1c87283f": {
           "technologies": []
         },
@@ -1666,9 +1657,6 @@
             "databricks",
             "snowflake"
           ]
-        },
-        "6062844f-b2a5-4b3c-915b-18d508a675e8": {
-          "technologies": []
         },
         "640432c8-dbdc-460a-ba91-f21a8a02760d": {
           "technologies": []
@@ -1686,9 +1674,6 @@
           "technologies": []
         },
         "8fa7a191-bf2b-415b-9df4-e26c076d6e0b": {
-          "technologies": []
-        },
-        "91b5c524-e36b-4e5e-9d1c-f42854fbf638": {
           "technologies": []
         },
         "925a47b7-963d-4bf2-abda-ecb7dca057aa": {
@@ -1867,12 +1852,6 @@
         },
         "956fc0f6-707e-48a4-bc2a-c44251de8d0f": {
           "technologies": []
-        },
-        "9b5eb1be-f337-4e44-87f5-6c17cc63907f": {
-          "technologies": [
-            "chatgpt",
-            "openai"
-          ]
         },
         "9d50eaa8-218e-4fe2-9720-20102ce8f400": {
           "technologies": []
@@ -2097,12 +2076,6 @@
         "45a2f3a8-82cb-479f-8a97-69b97ee0fa58": {
           "technologies": []
         },
-        "4b3d7d51-2a0c-4447-8d74-fc659c63894f": {
-          "technologies": [
-            "azure",
-            "claude"
-          ]
-        },
         "4b421804-280c-4913-9a0b-1be28ee3ff57": {
           "technologies": []
         },
@@ -2235,6 +2208,15 @@
         "cde449e7-f429-472c-897c-ff2ca47e260b": {
           "technologies": []
         },
+        "d27ec0dd-570d-4626-9962-2db3fc56b991": {
+          "technologies": [
+            "aws",
+            "azure",
+            "claude",
+            "langchain",
+            "openai"
+          ]
+        },
         "d2fd14bf-5e9c-4b7c-b0c6-17b40be4cc94": {
           "technologies": [
             "databricks"
@@ -2320,9 +2302,6 @@
         "92e2cccc-f06f-4b47-80ed-02baea7bab7d": {
           "technologies": []
         },
-        "b5bd1b9e-e649-4004-9aa2-6180d59cadbc": {
-          "technologies": []
-        },
         "d8ea5cec-9f2d-4218-ba4e-5fe734579973": {
           "technologies": []
         }
@@ -2361,8 +2340,16 @@
     "lever:wgsn": {
       "company": "wgsn",
       "jobs": {
+        "00541992-33ac-4db5-a99f-dac5b32b2193": {
+          "technologies": []
+        },
         "09835a93-a37e-405b-9619-38d1f741885c": {
           "technologies": []
+        },
+        "11501bdd-5358-411f-b94d-489a068991f4": {
+          "technologies": [
+            "salesforce"
+          ]
         },
         "3828313b-07ff-4745-81f3-c5e3b208c6d3": {
           "technologies": []
@@ -2441,6 +2428,9 @@
           "technologies": []
         },
         "2251af4e-28fb-445e-bcc1-2ae803323ca2": {
+          "technologies": []
+        },
+        "280a1171-2fb4-4af2-b3ea-0a613789c400": {
           "technologies": []
         },
         "306838f7-4499-4a73-8ce8-3740618dbec8": {
@@ -2556,6 +2546,6 @@
       "source": "lever"
     }
   },
-  "updated_at": "2026-12-16T02:19:58.925365+00:00",
+  "updated_at": "2026-12-16T17:14:49.209093+00:00",
   "version": 1
 }
