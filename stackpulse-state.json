@@ -229,6 +229,9 @@
         "25f7e284-af73-4693-8350-e22b370894b4": {
           "technologies": []
         },
+        "26dfd009-de9c-49a7-9c3e-9fdd0d58efd4": {
+          "technologies": []
+        },
         "2845294f-42b4-4517-9738-34e8e5d80126": {
           "technologies": []
         },
@@ -340,9 +343,6 @@
         "4f21e6fc-bf0d-48b7-a334-9a27f9109f64": {
           "technologies": []
         },
-        "50a5e850-547a-49e4-8b15-073bf7a913f6": {
-          "technologies": []
-        },
         "51dd4fbb-bf74-48fe-a96a-ea4aa89df3c4": {
           "technologies": []
         },
@@ -435,11 +435,6 @@
         },
         "7889bcbf-5f1d-4a9c-b3d8-e62613cd6038": {
           "technologies": []
-        },
-        "796ef75e-c5ee-4d21-9815-216f1c2b4247": {
-          "technologies": [
-            "salesforce"
-          ]
         },
         "7b12b3e1-63b1-4446-9c93-608fe502c3e9": {
           "technologies": []
@@ -584,6 +579,9 @@
         "b80221e6-4c41-4025-8a5d-10a1304582d7": {
           "technologies": []
         },
+        "b986f610-4656-42cd-a9b5-1c49bcc17e00": {
+          "technologies": []
+        },
         "bbb88d7c-c51d-41c7-b5d6-d5e29a9111e4": {
           "technologies": []
         },
@@ -607,9 +605,6 @@
           "technologies": []
         },
         "c1e6f885-6e3a-4409-8729-53c8925d250b": {
-          "technologies": []
-        },
-        "c25cb205-df5f-487e-896d-95d099e9fe3d": {
           "technologies": []
         },
         "c2ae4c61-efe9-49ab-ab81-3527bf1ac19d": {
@@ -642,6 +637,9 @@
             "gcp",
             "snowflake"
           ]
+        },
+        "c9cfd1b4-d3ee-40fc-87e3-8b1086145278": {
+          "technologies": []
         },
         "cd78c2fd-a2fc-4882-8b83-e23540b222d0": {
           "technologies": []
@@ -757,6 +755,9 @@
         "f4c3ce9c-f87f-4dc8-aa2e-492d915146a7": {
           "technologies": []
         },
+        "f6331feb-3ac2-4370-a084-05ca1258510b": {
+          "technologies": []
+        },
         "f71a0306-cdba-490e-9588-d10effbef165": {
           "technologies": []
         },
@@ -860,9 +861,6 @@
           ]
         },
         "566b9b49-b9fd-49f1-af5f-2eb39c6b9dd2": {
-          "technologies": []
-        },
-        "577305fd-35d4-41dc-918e-262eeeeb8f46": {
           "technologies": []
         },
         "5b3c7a7f-7b7b-4de3-a349-707ddab2dd02": {
@@ -1408,9 +1406,6 @@
         "3b92f862-f00c-41cd-8c1e-fae73997fbde": {
           "technologies": []
         },
-        "431dc3ee-ab06-4c27-b0e9-776489e9264d": {
-          "technologies": []
-        },
         "4c522ac8-51e2-4fa0-82ba-6d2836a712dd": {
           "technologies": []
         },
@@ -1436,9 +1431,6 @@
           "technologies": []
         },
         "70b35b11-8ce1-4eea-a9fd-44f30fe617f5": {
-          "technologies": []
-        },
-        "72907d16-2d4b-4daa-a8db-77439ec7fb92": {
           "technologies": []
         },
         "794d57b9-9269-4835-80b6-2be9c2d87921": {
@@ -2427,6 +2419,9 @@
         "0ff8aaeb-a07a-40d6-b0b4-e5ff5025a592": {
           "technologies": []
         },
+        "1491c359-4941-458f-a41b-cd27468180c0": {
+          "technologies": []
+        },
         "2251af4e-28fb-445e-bcc1-2ae803323ca2": {
           "technologies": []
         },
@@ -2461,9 +2456,6 @@
           "technologies": []
         },
         "4e991392-e28d-40b9-955a-cd20e7522438": {
-          "technologies": []
-        },
-        "52f7af5c-8803-41af-b4d3-3afd936e90bd": {
           "technologies": []
         },
         "64766311-38ee-4948-8f9b-d7562a0ac6ce": {
@@ -2520,6 +2512,9 @@
         "d133f623-3993-4a42-b1a4-a86f8917a15c": {
           "technologies": []
         },
+        "d27beba9-5f08-4331-87d1-70fdee0c69be": {
+          "technologies": []
+        },
         "e63e82d1-1cf0-4cbb-b019-0f380b3ed76d": {
           "technologies": []
         },
@@ -2546,6 +2541,6 @@
       "source": "lever"
     }
   },
-  "updated_at": "2026-12-16T17:14:49.209093+00:00",
+  "updated_at": "2026-12-17T13:05:11.458663+00:00",
   "version": 1
 }
