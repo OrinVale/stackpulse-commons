@@ -2,7 +2,6 @@
 brillio-2
 cents
 emburse
-enablecomp
 extremenetworks
 firemon
 investorflow
@@ -10,6 +9,7 @@ jumpcloud
 levelai
 loopreturns
 mendix
+pattern
 pointclickcare
 redoxengine
 revinate

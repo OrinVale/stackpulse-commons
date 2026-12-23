@@ -15,9 +15,6 @@
         "11721c63-a8b7-43a3-ac05-3c8b352f3b07": {
           "technologies": []
         },
-        "1339dbe1-2123-4425-83fa-bf1b44bdc93c": {
-          "technologies": []
-        },
         "167a10ac-fa11-4ab2-8ae8-1d96f31adc88": {
           "technologies": []
         },
@@ -165,6 +162,9 @@
           "technologies": []
         },
         "0aa83771-4fc6-4ed0-8898-dc79d718d9f6": {
+          "technologies": []
+        },
+        "0e9afd8a-c41f-4959-8504-09fba8f6d628": {
           "technologies": []
         },
         "0ec285a3-4f72-4f6e-a042-111306300cec": {
@@ -543,6 +543,9 @@
         "a4b44951-99ca-4519-a3af-f49978f124ae": {
           "technologies": []
         },
+        "a551d8cb-0831-43f8-9d56-6db1a93718a5": {
+          "technologies": []
+        },
         "a8b17d82-8d1c-4b81-98a3-76b4558ce534": {
           "technologies": []
         },
@@ -649,9 +652,6 @@
           "technologies": []
         },
         "d0b29407-395f-4ac9-9923-16838138ac33": {
-          "technologies": []
-        },
-        "d0f795a3-7832-411b-8de7-cfc4dcafc065": {
           "technologies": []
         },
         "d2b14485-c1ae-48f1-a085-546fcd6b52ba": {
@@ -771,9 +771,6 @@
         "fb4324fc-dba7-4c24-9856-5e1b084bc21f": {
           "technologies": []
         },
-        "fb4a95e8-9cbe-4c32-a31c-3a148b17791f": {
-          "technologies": []
-        },
         "fbeb1776-9c39-4225-a211-b4e0e307b140": {
           "technologies": [
             "claude",
@@ -818,6 +815,11 @@
         },
         "0fb18791-070e-4d6b-b13c-fbac5d173367": {
           "technologies": []
+        },
+        "0fd5ef8c-58de-4179-a2be-0f6d9acf30ff": {
+          "technologies": [
+            "aws"
+          ]
         },
         "10cef1d1-e2ae-4121-97f9-598f6e793e31": {
           "technologies": []
@@ -910,10 +912,9 @@
           "technologies": []
         },
         "c4c7b7e3-2c56-498e-9099-c452b4c9812e": {
-          "technologies": []
-        },
-        "c8965c6d-4c42-4df4-8162-42a6287ff253": {
-          "technologies": []
+          "technologies": [
+            "aws"
+          ]
         },
         "cc0d6a28-c087-441d-b8be-36973fd13323": {
           "technologies": [
@@ -953,43 +954,6 @@
         }
       },
       "site": "emburse",
-      "source": "lever"
-    },
-    "lever:enablecomp": {
-      "company": "enablecomp",
-      "jobs": {
-        "17138259-6232-4174-a8c2-722257c058d5": {
-          "technologies": []
-        },
-        "2694741f-5eb2-4f77-9a16-b2b99c10c72a": {
-          "technologies": []
-        },
-        "33f33ed0-c35e-4c4a-8c0d-36e28f0734dd": {
-          "technologies": []
-        },
-        "48248034-37e5-486c-a8f1-fc13d6ec62ed": {
-          "technologies": []
-        },
-        "8f2e4c1e-154c-474b-b0e7-1fc6d86849b3": {
-          "technologies": []
-        },
-        "9bafbcab-a773-4dc3-9a78-a7d8cbc675a9": {
-          "technologies": []
-        },
-        "a56b0389-3158-40d4-8187-3a410cb8d923": {
-          "technologies": []
-        },
-        "acfe400e-41c0-42df-9576-9b382a498f39": {
-          "technologies": []
-        },
-        "b9346545-9988-4c95-8187-1e58cc921e1d": {
-          "technologies": []
-        },
-        "bf1ec60b-29c7-4945-827d-a05bf6d1bb7b": {
-          "technologies": []
-        }
-      },
-      "site": "enablecomp",
       "source": "lever"
     },
     "lever:extremenetworks": {
@@ -1437,9 +1401,6 @@
         "d045efcf-da77-4ec8-976b-42de957c8f3d": {
           "technologies": []
         },
-        "f6cf0d3c-f5f0-4140-9b47-36849bba00eb": {
-          "technologies": []
-        },
         "fe814ed3-7c8e-49a1-9fb2-166bbcacc85e": {
           "technologies": []
         }
@@ -1544,6 +1505,9 @@
           ]
         },
         "d8185a7f-588c-44c3-9fa5-c193a80bca4a": {
+          "technologies": []
+        },
+        "dbd88604-f115-4e36-9d98-01b6ba42ba38": {
           "technologies": []
         },
         "e0f0018f-774f-468f-8697-ae5ccef04a85": {
@@ -1663,9 +1627,264 @@
       "site": "mendix",
       "source": "lever"
     },
+    "lever:pattern": {
+      "company": "pattern",
+      "jobs": {
+        "03f7f302-c31f-460b-a09d-ed0847524b20": {
+          "technologies": []
+        },
+        "048881c9-9b97-4f7d-9e57-566420851525": {
+          "technologies": []
+        },
+        "07e7f56e-c632-4a07-a497-930a22b88c83": {
+          "technologies": []
+        },
+        "09416215-a5e7-41ac-857f-e020a841ad9d": {
+          "technologies": []
+        },
+        "0a5fb421-e43b-4296-8cb0-83f2bfe07728": {
+          "technologies": []
+        },
+        "0ce6bf45-eee8-4243-9c0c-94b415e49c02": {
+          "technologies": []
+        },
+        "0d130ac0-85c7-4338-8895-699fb02c18d8": {
+          "technologies": []
+        },
+        "105916fc-7c22-4e9c-bb2d-253750004dd8": {
+          "technologies": []
+        },
+        "11d506fe-42e2-405d-ac8a-343b288a80e7": {
+          "technologies": []
+        },
+        "17a6caa4-3d27-4c3e-97f4-5d735bd95df0": {
+          "technologies": []
+        },
+        "184256c9-e6f8-4f9e-a287-63f172484e79": {
+          "technologies": []
+        },
+        "2010a9d3-3a98-482f-8f08-323cbe3b910c": {
+          "technologies": []
+        },
+        "22b5bbbe-bf8d-491f-acbf-2a76fa0d77d2": {
+          "technologies": []
+        },
+        "238fa36c-c3f0-48f9-987e-dd47bc47346f": {
+          "technologies": []
+        },
+        "24b668cd-ccaf-4193-ac44-288f6f8f5ebf": {
+          "technologies": []
+        },
+        "25086215-b8d6-493b-be32-9668a8840598": {
+          "technologies": []
+        },
+        "3060d9a9-28ad-4a3a-be52-68c2b063e911": {
+          "technologies": []
+        },
+        "382734b4-0820-478a-9988-97d82afd3e37": {
+          "technologies": []
+        },
+        "386d2280-e8c9-42c5-abcd-60c0f4d42805": {
+          "technologies": []
+        },
+        "4027eec4-0053-47ef-ab5b-3d1f55957ebe": {
+          "technologies": []
+        },
+        "453984e2-89bd-4906-b19e-4e94d767a911": {
+          "technologies": []
+        },
+        "46201f3f-7cc4-4fde-b7c3-39d63f401b09": {
+          "technologies": []
+        },
+        "46e768ce-e6d1-4729-9e6e-aff4dbd4a9d3": {
+          "technologies": []
+        },
+        "4a17be20-0c8a-4760-bad0-954007549e8d": {
+          "technologies": []
+        },
+        "4d57741e-a8cb-4470-a02d-26aab9569785": {
+          "technologies": []
+        },
+        "551769c8-f1c6-4854-9b71-ab0c95c881d4": {
+          "technologies": []
+        },
+        "5979de31-5675-492d-947e-48caa1c6ccf3": {
+          "technologies": []
+        },
+        "5b4a5ede-082f-4cb4-9816-2a5905932f85": {
+          "technologies": []
+        },
+        "669c582b-38c6-4eba-a27a-ebcf679e2bde": {
+          "technologies": []
+        },
+        "66a5213c-8ca1-433c-b1a2-f797f90747fc": {
+          "technologies": []
+        },
+        "66f4a867-e5e1-43cd-a555-f47edd491042": {
+          "technologies": []
+        },
+        "72e2ac05-24cc-49d9-ab07-650c5880d515": {
+          "technologies": []
+        },
+        "73378b4b-4ea4-4f94-8259-87ddbe3b2a4c": {
+          "technologies": []
+        },
+        "73bb06ab-5283-4a6c-9f43-dc2a6467f2b4": {
+          "technologies": []
+        },
+        "76a14cc0-2377-414d-a722-f397a00802f3": {
+          "technologies": []
+        },
+        "788d2cc5-61a2-4c99-9ef6-d881b40077ac": {
+          "technologies": []
+        },
+        "79945988-cd73-422b-9694-a3a3b4be94f5": {
+          "technologies": []
+        },
+        "79b39585-1864-4a89-bfb9-1c5e41b2e45d": {
+          "technologies": []
+        },
+        "7ad64aa3-fbcd-4113-8aff-fd5136f37f6c": {
+          "technologies": []
+        },
+        "7c7ecd7f-c704-46d2-97b3-e4f5b06e5d44": {
+          "technologies": []
+        },
+        "7f780344-982b-4ab1-9dec-cfdbd93bc0a0": {
+          "technologies": []
+        },
+        "80c1b90c-fe9c-4274-a950-963fd3ce379a": {
+          "technologies": []
+        },
+        "82ca848f-0562-4717-812f-929bcbd0f835": {
+          "technologies": []
+        },
+        "839b1895-7a9d-4bb6-bbfc-9c17b37e8f49": {
+          "technologies": []
+        },
+        "85586fb0-774f-4b77-9e7f-21e8402decb1": {
+          "technologies": []
+        },
+        "8aeeb2cc-b98e-4fdc-b5bd-b62f4f516a33": {
+          "technologies": []
+        },
+        "91f578b7-1fc7-4c90-a0d6-0fa0b95595e2": {
+          "technologies": []
+        },
+        "956fc0f6-707e-48a4-bc2a-c44251de8d0f": {
+          "technologies": []
+        },
+        "9ac4820b-7452-4ff7-9fa9-fe4cb3c6b680": {
+          "technologies": []
+        },
+        "9d50eaa8-218e-4fe2-9720-20102ce8f400": {
+          "technologies": []
+        },
+        "9fab7245-fb4e-48f4-84fd-c55910eebbdc": {
+          "technologies": []
+        },
+        "a1b4ca19-9e8b-4463-9330-557d6ee9ef4b": {
+          "technologies": []
+        },
+        "a5828efc-6aa2-4c84-bd88-8a7a47f2023c": {
+          "technologies": []
+        },
+        "a8d21bb8-58e6-4815-a003-40299f739f7d": {
+          "technologies": []
+        },
+        "ae184541-927d-40d6-974a-863d5a6e9f78": {
+          "technologies": []
+        },
+        "afc30a73-05e4-4509-847e-e92a59d3a78f": {
+          "technologies": []
+        },
+        "b2f8db66-d662-49a7-a8c0-654d68e20a4a": {
+          "technologies": [
+            "snowflake"
+          ]
+        },
+        "b4fe4e5b-ae2b-44d3-a05e-aa6ef939e0e1": {
+          "technologies": []
+        },
+        "b510572d-f7da-4c5a-bcb8-b7485e395e91": {
+          "technologies": []
+        },
+        "b9ad2afc-de1f-4c2c-aa57-f5ca26e5d09a": {
+          "technologies": []
+        },
+        "bbdeefa2-d8b0-4446-b37d-de2bb0d16374": {
+          "technologies": []
+        },
+        "c0b145ac-0a78-4acb-84e4-8c68ac2b868e": {
+          "technologies": []
+        },
+        "c436505e-adc2-45ca-83ea-acb772f63e9f": {
+          "technologies": []
+        },
+        "c5711e08-a849-4fbe-8604-0d913deb38ed": {
+          "technologies": []
+        },
+        "c869fa8e-490a-4786-a2c7-6e6bb2fb31bf": {
+          "technologies": []
+        },
+        "cbe97d8c-cb19-4817-9f01-19b175ce84af": {
+          "technologies": []
+        },
+        "cee72e70-b90e-498f-a574-8519867d85e8": {
+          "technologies": []
+        },
+        "d279e13a-8afd-4a49-a865-62d729a85f78": {
+          "technologies": []
+        },
+        "d59e0540-8698-49ec-b368-41448d2fd787": {
+          "technologies": []
+        },
+        "d60859f0-6722-4565-abd7-b54e6d345946": {
+          "technologies": []
+        },
+        "d82e0c9f-bcf5-4633-99cd-b2788d4cdd3a": {
+          "technologies": []
+        },
+        "e029f256-ac00-4868-863f-9b755e93d85b": {
+          "technologies": []
+        },
+        "e892c045-4035-4979-b9bd-bb1eaff0ed5f": {
+          "technologies": []
+        },
+        "f09e3e26-30da-480f-8a91-0e353f19c016": {
+          "technologies": []
+        },
+        "f1755896-a30d-472a-b627-d54fe5cbf435": {
+          "technologies": []
+        },
+        "f1fd4fce-6cc4-4db4-8e74-3de989d85dc0": {
+          "technologies": [
+            "chatgpt",
+            "openai"
+          ]
+        },
+        "f29230dd-47f1-4126-b1b5-9ac1d6e14740": {
+          "technologies": []
+        },
+        "f38bf771-54c1-4199-99a5-b5ad32cb5885": {
+          "technologies": []
+        },
+        "fa61a3ae-1cf8-406c-852b-f3d8eabe6731": {
+          "technologies": []
+        },
+        "ff32f1c6-4ff9-477b-af69-6e3a63a97f26": {
+          "technologies": []
+        }
+      },
+      "site": "pattern",
+      "source": "lever"
+    },
     "lever:pointclickcare": {
       "company": "pointclickcare",
       "jobs": {
+        "028f90e1-8cfb-49e0-b81b-0e5d0598e542": {
+          "technologies": []
+        },
         "06994a56-6fbe-4003-b47e-2669a8c57b2e": {
           "technologies": [
             "marketo"
@@ -1796,12 +2015,6 @@
             "openai"
           ]
         },
-        "5e76786a-032c-464e-ad91-d4ecc3cd905f": {
-          "technologies": [
-            "claude",
-            "salesforce"
-          ]
-        },
         "6437f2af-64d3-4832-834a-3f61227fb9f0": {
           "technologies": []
         },
@@ -1812,11 +2025,6 @@
         },
         "65e3d475-44cb-49d9-a190-4c6af7a77fab": {
           "technologies": []
-        },
-        "6982f604-e37b-4455-a843-6c60d1d2078f": {
-          "technologies": [
-            "salesforce"
-          ]
         },
         "6d384d7b-3024-4d2b-b411-fb4aaf87e88f": {
           "technologies": []
@@ -1929,11 +2137,6 @@
             "salesforce"
           ]
         },
-        "d6978737-10ed-44d0-a38d-9494f540406f": {
-          "technologies": [
-            "salesforce"
-          ]
-        },
         "dd8a5cee-054e-46fe-be82-f246d4dda50e": {
           "technologies": []
         },
@@ -1941,6 +2144,9 @@
           "technologies": []
         },
         "e10e4d88-3bd6-4200-8052-bb330da3e466": {
+          "technologies": []
+        },
+        "e4bde500-bef3-4e53-a52e-f4caf5e1b754": {
           "technologies": []
         },
         "e56d6df3-16fb-4652-9d97-c6140700d2e0": {
@@ -1987,6 +2193,9 @@
     "lever:redoxengine": {
       "company": "redoxengine",
       "jobs": {
+        "01cf09b5-fb5e-43af-8b92-8fa0988be800": {
+          "technologies": []
+        },
         "3bc12e88-5f4f-478a-b309-8734ca791344": {
           "technologies": []
         },
@@ -2018,9 +2227,6 @@
         "5efce37d-72c5-49ad-98e6-7e195a675d16": {
           "technologies": []
         },
-        "8867e8bc-ee00-489b-82c4-3c01b02eb1e5": {
-          "technologies": []
-        },
         "9ae1c8c2-324f-4f25-b966-fe3b957de7eb": {
           "technologies": []
         },
@@ -2041,6 +2247,9 @@
           "technologies": [
             "salesforce"
           ]
+        },
+        "2e29583a-df79-417f-9ae5-02997fd5ad90": {
+          "technologies": []
         },
         "432c02af-fdcf-436a-bf64-3804e20932b1": {
           "technologies": []
@@ -2141,9 +2350,6 @@
         "82934db2-bcdd-47c1-a2f5-f4259341760b": {
           "technologies": []
         },
-        "859d0ced-47af-4fd8-8458-34c78742f2e0": {
-          "technologies": []
-        },
         "8b47a29d-6419-4346-a4c1-beea19e570d0": {
           "technologies": []
         },
@@ -2168,9 +2374,6 @@
         "bdc071f3-2204-4105-bdb5-721a46bad44a": {
           "technologies": []
         },
-        "bfafb267-2318-496f-a41d-c99d60894eb1": {
-          "technologies": []
-        },
         "cc44fe73-5dbf-4a1a-924d-3dde59d157dc": {
           "technologies": []
         },
@@ -2178,9 +2381,6 @@
           "technologies": []
         },
         "e63e82d1-1cf0-4cbb-b019-0f380b3ed76d": {
-          "technologies": []
-        },
-        "e8c109ad-3f02-4d0a-9520-3dc01fae017d": {
           "technologies": []
         },
         "f07b0a4a-98fd-4a79-9633-5c1243c0409e": {
@@ -2203,6 +2403,6 @@
       "source": "lever"
     }
   },
-  "updated_at": "2026-12-22T14:00:44.390446+00:00",
+  "updated_at": "2026-12-23T13:49:26.354082+00:00",
   "version": 1
 }
