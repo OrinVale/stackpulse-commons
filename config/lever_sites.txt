@@ -1,6 +1,5 @@
 360learning
 brillio-2
-cents
 emburse
 enablecomp
 extremenetworks
@@ -14,5 +13,4 @@ pattern
 pointclickcare
 redoxengine
 revinate
-wgsn
 wpromote
