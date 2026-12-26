@@ -785,6 +785,28 @@
       "site": "brillio-2",
       "source": "lever"
     },
+    "lever:cents": {
+      "company": "cents",
+      "jobs": {
+        "10395ded-17cd-4140-ab10-b88a2cdbc1fe": {
+          "technologies": []
+        },
+        "4a5f5527-7b0a-4909-a6f6-09031aa31e62": {
+          "technologies": []
+        },
+        "5880fabc-a707-4d3e-ace0-a0a1ebe0f3c5": {
+          "technologies": []
+        },
+        "d5a4efe5-4a41-4a74-85bc-43c0bfb9787e": {
+          "technologies": []
+        },
+        "ee2c2650-0f98-4f4f-9e3f-9239648e4444": {
+          "technologies": []
+        }
+      },
+      "site": "cents",
+      "source": "lever"
+    },
     "lever:emburse": {
       "company": "emburse",
       "jobs": {
@@ -1351,9 +1373,6 @@
         "01b5ce4e-c0ff-4875-8a70-3380b1570c06": {
           "technologies": []
         },
-        "097d7a4b-c79f-41fe-8173-3271e5558381": {
-          "technologies": []
-        },
         "0c72f8ee-8074-4d46-ba36-5217fba8cfa6": {
           "technologies": []
         },
@@ -1894,12 +1913,6 @@
         "f1755896-a30d-472a-b627-d54fe5cbf435": {
           "technologies": []
         },
-        "f1fd4fce-6cc4-4db4-8e74-3de989d85dc0": {
-          "technologies": [
-            "chatgpt",
-            "openai"
-          ]
-        },
         "f29230dd-47f1-4126-b1b5-9ac1d6e14740": {
           "technologies": []
         },
@@ -1914,6 +1927,316 @@
         }
       },
       "site": "pattern",
+      "source": "lever"
+    },
+    "lever:pointclickcare": {
+      "company": "pointclickcare",
+      "jobs": {
+        "028f90e1-8cfb-49e0-b81b-0e5d0598e542": {
+          "technologies": []
+        },
+        "06994a56-6fbe-4003-b47e-2669a8c57b2e": {
+          "technologies": [
+            "marketo"
+          ]
+        },
+        "095316a6-06ec-422a-aef6-34a1f884056c": {
+          "technologies": [
+            "aws",
+            "azure"
+          ]
+        },
+        "0dbddaac-9166-4333-81a4-d2e956dc1a4f": {
+          "technologies": []
+        },
+        "0f70d7b6-129c-48e0-a4bb-aa4c26097c4b": {
+          "technologies": []
+        },
+        "14b74438-b9fa-48d5-8f32-5f1b47e05d7c": {
+          "technologies": [
+            "azure",
+            "claude"
+          ]
+        },
+        "14d2d397-7f85-4771-91d8-ce761919262e": {
+          "technologies": []
+        },
+        "150b07cd-04e9-46c4-9015-114498f3798c": {
+          "technologies": [
+            "aws",
+            "azure",
+            "databricks",
+            "gcp"
+          ]
+        },
+        "1648fda5-539d-4e95-928c-193fb758b08e": {
+          "technologies": []
+        },
+        "1845f0e3-efb1-4fc4-abc1-187049ff2996": {
+          "technologies": []
+        },
+        "1b9e4ba0-8448-4595-98ae-7a97dd36c1a1": {
+          "technologies": [
+            "azure",
+            "claude"
+          ]
+        },
+        "1f323fec-afe0-434f-a479-440a5b96acb6": {
+          "technologies": []
+        },
+        "1f69f498-aa0f-4b15-9153-e2b4be802228": {
+          "technologies": []
+        },
+        "27ea212e-092c-4567-bb56-fc17a71fcc4c": {
+          "technologies": [
+            "aws",
+            "azure",
+            "databricks",
+            "dbt",
+            "gcp"
+          ]
+        },
+        "28537fcc-b49a-4187-a3fe-a2016af68fe4": {
+          "technologies": []
+        },
+        "29937081-c433-4573-bc55-47dce4debe58": {
+          "technologies": [
+            "salesforce"
+          ]
+        },
+        "2e2fd17b-7360-449b-9fd4-de722f49a51f": {
+          "technologies": [
+            "aws",
+            "azure",
+            "databricks",
+            "langchain",
+            "llamaindex"
+          ]
+        },
+        "3854caa1-2817-4a69-82ab-570632279879": {
+          "technologies": []
+        },
+        "4127008b-8bf2-43b1-9500-102642f0b1e8": {
+          "technologies": []
+        },
+        "417595c0-0463-4079-8530-debbeeb9e561": {
+          "technologies": []
+        },
+        "419d8aa9-e0ac-4e9d-8219-13a1126c4058": {
+          "technologies": []
+        },
+        "423445e1-953c-45e2-a9ac-ce46598c89d7": {
+          "technologies": [
+            "aws",
+            "azure",
+            "databricks",
+            "gcp"
+          ]
+        },
+        "45a2f3a8-82cb-479f-8a97-69b97ee0fa58": {
+          "technologies": []
+        },
+        "4b421804-280c-4913-9a0b-1be28ee3ff57": {
+          "technologies": []
+        },
+        "4ea12354-5f5a-48f4-86a8-1d66fbe84b22": {
+          "technologies": []
+        },
+        "507b05f9-e8cb-4dbc-a8a7-c5b55bd65121": {
+          "technologies": []
+        },
+        "5514c39e-d264-4456-9e59-013c3ea5e762": {
+          "technologies": []
+        },
+        "560fc3cf-e98e-44aa-b9b8-3ac3f3513b68": {
+          "technologies": []
+        },
+        "56e13d29-7f5e-4c80-b9cf-8f12a17db1a0": {
+          "technologies": [
+            "azure",
+            "claude",
+            "openai"
+          ]
+        },
+        "59f922cd-ec14-4c5d-8960-7013d5f1d298": {
+          "technologies": []
+        },
+        "6437f2af-64d3-4832-834a-3f61227fb9f0": {
+          "technologies": []
+        },
+        "6526fc85-7320-4d6d-adce-5be5e1c1e198": {
+          "technologies": [
+            "databricks"
+          ]
+        },
+        "65e3d475-44cb-49d9-a190-4c6af7a77fab": {
+          "technologies": []
+        },
+        "6d384d7b-3024-4d2b-b411-fb4aaf87e88f": {
+          "technologies": []
+        },
+        "73ad5135-fd75-449d-8008-df929acb80c2": {
+          "technologies": []
+        },
+        "7eeaf73c-9d8c-4c25-a40c-79e44328357f": {
+          "technologies": [
+            "azure",
+            "databricks",
+            "openai"
+          ]
+        },
+        "83ca2463-47c9-4efe-82fe-6e9dd288a48b": {
+          "technologies": []
+        },
+        "84909f18-2874-4a24-98dd-e7fdd6aed00e": {
+          "technologies": []
+        },
+        "85ba9c8c-7156-4644-93d8-def035381261": {
+          "technologies": []
+        },
+        "86aeece2-17e6-43d2-af54-7cdc73146eab": {
+          "technologies": []
+        },
+        "899746e0-510c-4f3f-80df-cd381b077cae": {
+          "technologies": []
+        },
+        "94b85a28-9893-48c5-a2bb-a50175887ef1": {
+          "technologies": [
+            "aws",
+            "azure",
+            "gcp"
+          ]
+        },
+        "972c9931-ca55-4263-bc0d-75afc697e3b9": {
+          "technologies": []
+        },
+        "9c0f7fc2-201d-4c54-a2d1-99fef1077a16": {
+          "technologies": []
+        },
+        "9fc89357-9533-43ce-a78f-730c745a1da0": {
+          "technologies": []
+        },
+        "a7bbd56c-c85d-46d7-81b5-f07ca76ecedc": {
+          "technologies": []
+        },
+        "afe14422-4212-43cd-881d-81cacd337967": {
+          "technologies": []
+        },
+        "b3757919-10c4-4993-ad0d-ba58df30a327": {
+          "technologies": [
+            "azure",
+            "databricks",
+            "openai"
+          ]
+        },
+        "b5d0760b-92bb-4f7f-9ab7-b38006e44bcb": {
+          "technologies": []
+        },
+        "b9aa8736-cf2e-4e5a-b929-e998a7d6d3c5": {
+          "technologies": []
+        },
+        "c27a6547-a9fa-4a3e-a8a2-424f2e086f8e": {
+          "technologies": []
+        },
+        "c28f5039-42db-48e6-b421-7600b4811895": {
+          "technologies": []
+        },
+        "c9e32e34-1a83-435a-9b10-e588cc82f402": {
+          "technologies": []
+        },
+        "cc3639a0-b7b4-470f-ac3f-e0b0ef4e856e": {
+          "technologies": []
+        },
+        "ccdecc93-aef2-4b2b-a981-6843f3c16221": {
+          "technologies": [
+            "aws",
+            "azure",
+            "databricks",
+            "gcp"
+          ]
+        },
+        "cde449e7-f429-472c-897c-ff2ca47e260b": {
+          "technologies": []
+        },
+        "d27ec0dd-570d-4626-9962-2db3fc56b991": {
+          "technologies": [
+            "aws",
+            "azure",
+            "claude",
+            "langchain",
+            "openai"
+          ]
+        },
+        "d2fd14bf-5e9c-4b7c-b0c6-17b40be4cc94": {
+          "technologies": [
+            "databricks"
+          ]
+        },
+        "d47fa7f0-0d0b-472f-87f1-63365c03c15a": {
+          "technologies": []
+        },
+        "d5a3b2fe-4163-4f69-8d3d-8143139c5ff1": {
+          "technologies": []
+        },
+        "d668b17e-8c5c-4287-bf44-c7681701d5ce": {
+          "technologies": [
+            "salesforce"
+          ]
+        },
+        "dd8a5cee-054e-46fe-be82-f246d4dda50e": {
+          "technologies": []
+        },
+        "dde034d1-b506-46e6-bece-15adc6483ae1": {
+          "technologies": []
+        },
+        "e10e4d88-3bd6-4200-8052-bb330da3e466": {
+          "technologies": []
+        },
+        "e4bde500-bef3-4e53-a52e-f4caf5e1b754": {
+          "technologies": []
+        },
+        "e56d6df3-16fb-4652-9d97-c6140700d2e0": {
+          "technologies": [
+            "azure"
+          ]
+        },
+        "f1d4ca63-b465-499c-9a9c-a2ac603977df": {
+          "technologies": []
+        },
+        "f3b98e59-ddbd-460b-9e60-7b2bfccfc8f1": {
+          "technologies": []
+        },
+        "f4a9317a-bf92-4f74-b85e-b8a01b8b0aa1": {
+          "technologies": []
+        },
+        "f898bbb1-6d98-4708-9762-414799038ea4": {
+          "technologies": [
+            "aws",
+            "azure",
+            "databricks",
+            "langchain",
+            "llamaindex"
+          ]
+        },
+        "faff149d-3b2a-43e7-bcab-ee4a2f67dda0": {
+          "technologies": [
+            "aws",
+            "azure",
+            "databricks",
+            "dbt",
+            "gcp"
+          ]
+        },
+        "fb6cb4a7-3a96-4adc-beb1-23140110c0ab": {
+          "technologies": []
+        },
+        "ff531031-8596-4ade-a81d-193053e07230": {
+          "technologies": [
+            "salesforce"
+          ]
+        }
+      },
+      "site": "pointclickcare",
       "source": "lever"
     },
     "lever:redoxengine": {
@@ -1963,6 +2286,43 @@
       "site": "revinate",
       "source": "lever"
     },
+    "lever:wgsn": {
+      "company": "wgsn",
+      "jobs": {
+        "09835a93-a37e-405b-9619-38d1f741885c": {
+          "technologies": []
+        },
+        "11501bdd-5358-411f-b94d-489a068991f4": {
+          "technologies": [
+            "salesforce"
+          ]
+        },
+        "432c02af-fdcf-436a-bf64-3804e20932b1": {
+          "technologies": []
+        },
+        "53603b54-5308-4049-a3ce-6c98e383cd9f": {
+          "technologies": []
+        },
+        "97573d79-a0a0-4045-b1d7-c2cd1997aee5": {
+          "technologies": [
+            "salesforce"
+          ]
+        },
+        "a55b5b02-8f3e-432a-bd95-9d8e1e0b8bd9": {
+          "technologies": [
+            "salesforce"
+          ]
+        },
+        "afa28929-f515-4cbe-a390-ac3a9c64e034": {
+          "technologies": []
+        },
+        "ca0d8ee6-dd61-4d8d-9f23-47c8da8ebf0c": {
+          "technologies": []
+        }
+      },
+      "site": "wgsn",
+      "source": "lever"
+    },
     "lever:wpromote": {
       "company": "wpromote",
       "jobs": {
@@ -1970,9 +2330,6 @@
           "technologies": []
         },
         "0432f340-3fd9-4dd0-8232-9269164b978f": {
-          "technologies": []
-        },
-        "099ca404-434a-441f-9d86-e18df35ed54f": {
           "technologies": []
         },
         "0dc7fabc-4587-4fc9-b743-a3949f2f649b": {
@@ -2044,9 +2401,6 @@
         "a6a1959b-ce41-4481-ae69-c1c81c4364e0": {
           "technologies": []
         },
-        "b1bf5d72-2db0-4f55-8950-08c5dd3151f5": {
-          "technologies": []
-        },
         "b722b582-19c4-4615-bf80-3eeb751a8602": {
           "technologies": []
         },
@@ -2085,6 +2439,6 @@
       "source": "lever"
     }
   },
-  "updated_at": "2026-12-25T13:47:33.676299+00:00",
+  "updated_at": "2026-12-26T13:03:06.547000+00:00",
   "version": 1
 }
